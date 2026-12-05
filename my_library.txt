@@ -1,0 +1,140 @@
+BOOK;The Three-Body Problem;Cixin Liu;2008;1
+BOOK;Lilac Girls;Martha Hall Kelly;2016;0
+BOOK;The Seven Year Slip;Ashley Poston;2023;0
+BOOK;If We Were Villains;M. L. Rio;2017;0
+BOOK;So Good They Can't Ignore You;Cal Newport;2012;0
+BOOK;Rich Dad, Poor Dad;Robert T. Kiyosaki;1997;0
+BOOK;The Year of the Flood;Margaret Atwood;2009;1
+BOOK;Oryx and Crake;Margaret Atwood;2013;0
+BOOK;MaddAddam;Margaret Atwood;2013;0
+BOOK;The Way of the Superior Man;David Deida;1997;0
+BOOK;The Dark Forest;Cixin Liu;2015;0
+BOOK;Death's End;Cixin Liu;2016;0
+BOOK;Mating in Captivity;Esther Perel;2006;0
+BOOK;The Devil's Element;Dan Egan;2023;0
+BOOK;Lost Roses;Martha Hall Kelly;2019;0
+BOOK;Sunflower Sisters;Martha Hall Kelly;2021;0
+BOOK;Homo Deus: A History of Tomorrow;Yuval Noah Harari;2015;0
+BOOK;Slow Productivity: The Lost Art of Accomplishment Without Burnout;Cal Newport;2024;0
+BOOK;The Laws of Human Nature;Robert Greene;2018;0
+BOOK;Halo: Bad Blood;Matt Forbeck;2018;0
+BOOK;Halo: Broken Circle;Halo: Broken Circle;2014;0
+BOOK;The Chalk Man;C.J. Tudor;2018;0
+BOOK;It Ends with Us;Colleen Hoover;2016;0
+BOOK;It Starts with Us;Colleen Hoover;2022;0
+BOOK;North and South;Elizabeth Gaskell;1855;0
+BOOK;The Warmth of Other Suns: The Epic Story of America's Great Migration;Isabel Wilkerson;2010;0
+BOOK;A Certain Hunger;Chelsea G. Summers;2019;0
+BOOK;Fahrenheit 451;Ray Bradbury;1963;0
+BOOK;Anna Karenina;Leo Tolstoy & Aylmer Maude;1878;0
+BOOK;Blown for Good: Behind the Iron Curtain of Scientology;Marc Headley & Mark Rathbun;2009;0
+BOOK;Lock Every Door;Riley Sager;2019;0
+BOOK;My Lovely Wife;Samantha Downing;2019;0
+BOOK;Th1rt3en;Steve Cavanagh;2018;0
+BOOK;Local Woman Missing;Mary Kubica;2021;0
+BOOK;The Silent Patient;Alex Michaelides;2019;0
+BOOK;Sorcery of Thorns;Margaret Rogerson;2019;0
+BOOK;A Gentleman in Moscow;Amor Towles;2016;0
+BOOK;The Red Notebook;Antoine Laurain;2014;0
+BOOK;The Handmaid's Tale;Margaret Atwood;1985;0
+BOOK;The Queen of Nothing;Holly Black;2019;0
+BOOK;Seven Days in June;Tia Williams;2021;0
+BOOK;A Little Life;Hanya Yanagihara;2015;0
+BOOK;These Violent Delights;Chloe Gong;2020;0
+BOOK;Blood of Silver;Allie Nguyen;2026;0
+BOOK;Wolves of Empire;L. E. Garrison;2026;0
+BOOK;Mark of the Warrior;Shannon Lee & Fonda Lee;2026;0
+BOOK;Flesh and Blood;Don Bentley;2026;0
+BOOK;The Devil You Know;David Archer & Vince Vogel;2026;0
+BOOK;Twisted Chance;Mary Stone;2026;0
+BOOK;Real Food Fake Food;Larry Olmsted;2016;0
+BOOK;I am Malala;Malala Yousafzai & Christina Lamb;2012;0
+BOOK;Hidden Valley Road;Robert Kolker;2020;0
+BOOK;An American Sickness;Elisabeth Rosenthal;2017;0
+BOOK;Maze Runner: The Death Cure;Eric Carrasco;2017;0
+BOOK;Catch-22;Joseph Heller;1961;0
+BOOK;The Diary of a Young Girl;Anne Frank;1947;0
+BOOK;The Sixth Faction;Veronica Roth;2026;0
+BOOK;The Trusted;Marisa de los Santos;2026;0
+BOOK;Before I Disappear;Cate Quinn;2026;0
+BOOK;All My Sisters and Me;Sheryl Lister;2026;0
+BOOK;Bad Company;Sara Paretsky;2026;0
+BOOK;Miss Archer;Jordan Harrison;2027;0
+BOOK;The Last Emperor of China;Paul French;2026;0
+BOOK;It Looks Like You in the Dark;Mathilda Zeller;2026;0
+BOOK;Worry Box;Chris Panatier;2026;0
+BOOK;The Unheld;Daniela E Ostrowski;2026;0
+BOOK;The Dinner Party;Freida McFadden;2026;0
+BOOK;The Seven Husbands of Evelyn Hugo;Taylor Jenkins Reid;2017;0
+BOOK;Yesteryear;Caro Claire Burke;2026;0
+BOOK;The Song of Achilles;Madeline Miller;2011;0
+EBOOK;Pride and Prejudice;Jane Austen;1813;0;0.8
+EBOOK;Kim Jiyoung, Born 1982;Cho Nam-Joo;2016;0;2.1
+EBOOK;Pretty Girls;Karin Slaughter;2015;0;3.4
+EBOOK;The Only Good Indians;Stephen Graham Jones;2020;0;2.9
+EBOOK;The Organ Thieves;Chip Jones;2020;0;4.2
+EBOOK;How to Take Smart Notes;Sönke Ahrens;2017;0;3.1
+EBOOK;Sense and Sensibility;Jane Austen;1811;0;2
+EBOOK;Tender is the Flesh;Agustina Bazterrica;2020;0;1.3
+EBOOK;What We Owe the Future;William MacAskill;2022;0;2.2
+EBOOK;We Should Get Together;Kat Vellos;2020;0;1.6
+EBOOK;Read Dangerously: The Subversive Power of Literature in Troubled Times;Azar Nafisi;2022;0;2.2
+EBOOK;Insane: America's Criminal Treatment of Mental Illness;Alisa Roth;2018;0;3
+EBOOK;The Omnivore's Dilemma: A Natural History of Four Meals;Michael Pollan;2006;0;3
+EBOOK;She Has Her Mother's Laugh: The Powers, Perversions, and Potential of Heredity;Carl Zimmer;2018;0;1.4
+EBOOK;The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life;Mark Manson;2016;0;2
+EBOOK;The 33 Strategies of War;Robert Greene;2025;0;2
+EBOOK;Dead Silence;S.A. Barnes;2022;0;2.3
+EBOOK;Eyes of the Void;Adrian Tchaikovsky;2022;0;2.3
+EBOOK;Broken Dolls Deliverance;Mique Watson;2023;0;2
+EBOOK;I'm Glad My Mom Died;Jennette McCurdy;2022;0;3
+EBOOK;A Memory Called Empire;Arkady Martine;2019;0;3.4
+EBOOK;Happy All the Time;Laurie Colwin;1978;0;3.2
+EBOOK;The House of Mirth;Edith Wharton & Nina Bawden;1905;0;3.4
+EBOOK;And Then There Were None;Agatha Christie;1939;0;3.4
+EBOOK;Project Hail Mary;Andy Weir;2021;0;4.5
+EBOOK;How to Kill Your Family;Bella Mackie;2021;0;2.1
+EBOOK;Luna: Moon Rising;Ian McDonald;2019;0;3.4
+EBOOK;100% Match;Patrick C. Harrison III;2022;0;1.2
+EBOOK;Legends & Lattes;Travis Baldree;2022;0;2.3
+EBOOK;All the Light We Cannot See;Anthony Doerr;2014;0;2.3
+EBOOK;Cows;Matthew Stokoe;1998;0;2.3
+EBOOK;The Visitor;Sergio Gomez;2020;0;2.3
+EBOOK;Prudence Marsh Is Not a Nobody Anymore;Emily Krempholtz;2026;0;3.2
+EBOOK;This Is How You Lose the Time War;Amal El-Mohtar & Max Gladstone, 2019;2019;0;3
+EBOOK;Swipe Bite;Alexandra Vasti;2026;0;3.4
+EBOOK;Tenderly Betrayed;Hannah Linder;2026;0;3.2
+EBOOK;The Shadow of the Gods;John Gwynne;2021;0;4.5
+EBOOK;The Hunger of the Gods;John Gwynne;2022;0;3.4
+EBOOK;The Fury of the Gods;John Gwynne;2024;0;3.2
+EBOOK;Breach Point;L.T. Ryan & K.T. Crowe;2026;0;2.3
+EBOOK;Finding the Mother Tree;Suzanne Simard;2021;0;1.3
+EBOOK;The Cavalier;Israh Azizi;2022;0;3.4
+EBOOK;The Ashes Know Her Name;Denise Nussbaum;2025;0;3.4
+EBOOK;Aren’t Real Marines Yet;Gregory Hebert;2023;0;2.4
+EBOOK;Snowfall's Reckoning;Denise Nussbaum;2026;0;3.2
+EBOOK;Night of the Bear;Alan Cockrell & Richard Hess;2025;0;2.3
+EBOOK;To Kill a Mockingbird;Harper Lee;1960;0;3.4
+EBOOK;1984;George Orwell & Thomas Pynchon;1949;0;3.2
+EBOOK;Deadlock;Chloe Gong;2026;0;3.2
+EBOOK;The Hunger Games;Suzanne Collins;2008;0;4.5
+EBOOK;Uglies;Scott Westerfeld;2005;0;2.3
+EBOOK;The 5th Wave;Rick Yancey;2013;0;3.4
+EBOOK;A Marriage by the Sea;Jody Hedlund;2026;0;3.2
+EBOOK;Nanny Nanny;K Chiucarello;2026;0;3.2
+EBOOK;The Coworker;Freida McFadden;2023;0;1.3
+EBOOK;The Butcher;Jennifer Hillier;2014;0;3.2
+EBOOK;Such Quiet Girls;Noelle W. Ihli;2025;0;2.3
+EBOOK;Keep It in the Family;John Marrs;2022;0;2.2
+EBOOK;Eternal Glow;Heather Gay;2026;0;3.2
+EBOOK;The Body in the Bath;Ragnar Jónasson;2026;0;2.3
+EBOOK;Boiling Point: How America Brought War to Ukraine;Stephen Kinzer;2026;0;3.2
+EBOOK;Big Math: The Hidden Codes That Run Our World;Steven Strogatz & Alex Townsend;2026;0;2.3
+EBOOK;Swan Song: Diana, My Sister;Charles Spencer;2026;0;3.2
+EBOOK;Crime Wave;Sean T. Lafferty;2026;0;3.4
+EBOOK;The Da Vinci Code;Dan Brown;2003;0;2.3
+EBOOK;Good Joy, Bad Joy;Mikki Brammer;2026;0;1.3
+EBOOK;Bones of Jade, Flesh Like Ice;Gracie Marsden;2026;0;3.2
+EBOOK;Ride The Free Wind;F. Rosanne Bittner;1984;0;3.4
+EBOOK;The Killer Angels;Michael Shaara;1974;0;2.3
+EBOOK;Lessons in Chemistry;Bonnie Garmus;2022;0;3.2
