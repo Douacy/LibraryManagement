@@ -16,7 +16,7 @@ The whole point of the program is to answer one simple question:
 
 ---
 
-## 🗂️ What's in this folder? (who does what)
+## 🗂️ What's in this folder? (who does what) 🗂️
 
 When you first open the folder it can look like a lot of files. But it's really just
 **4 characters**, each with ONE job. I like to think of it like a real library:
@@ -51,7 +51,7 @@ Here's what happens when you borrow paper book #1:
 
 ---
 
-## ⚙️ How to compile and run
+## ⚙️ How to compile and run ⚙️
 
 Extract the project first and open a terminal in the folder that contains `main.cpp`, `library.txt` and `gui/`.
 You need a C++11 compiler (I used **g++** with MSYS2 on Windows).
@@ -72,7 +72,7 @@ The console starts with an empty catalogue. Choosing 0 writes the current sessio
 
 ---
 
-## 🎛️ What the program does (the menu)
+## 🎛️ What the program does (the menu) 🎛️
 
 ```
 1. Add a paper book            5. Borrow an item
@@ -104,7 +104,7 @@ That's also why titles and authors **can't contain `;`**: it would break the lin
 
 ---
 
-## 🧠 My main design choices (and why)
+## 🧠 My main design choices (and why) 🧠
 
 **1. Encapsulation: nobody touches a book's data directly.**
 All the attributes in `Book` are `private`. You can *read* them (getters) but there are **no setters**.
@@ -138,7 +138,7 @@ which rejects letters, empty lines and things like `12abc`, and asks again inste
 
 ---
 
-## 🧪 Tests I ran (and what happened)
+## 🧪 Tests I ran (and what happened) 🧪
 
 ### The official acceptance scenario (brief §5.2)
 
@@ -176,7 +176,7 @@ which rejects letters, empty lines and things like `12abc`, and asks again inste
 
 ---
 
-## ⚠️ My Known limitations
+## ⚠️ My Known limitations ⚠️
 
 - The **console** version doesn't reload `library.txt` when it starts. The brief says that's a bonus, and the GUI does it.
 - Search is exact and case-sensitive on purpose (the GUI has a flexible search as a bonus).
@@ -186,7 +186,7 @@ which rejects letters, empty lines and things like `12abc`, and asks again inste
 
 ---
 
-## ✨ Bonus features
+## ✨ Bonus features ✨
 
 The brief said *"go further and let your imagination run free"*, so... I did. 😄
 I'm a big reader and I already track my books in Notion, so I turned the bonus part into
@@ -325,7 +325,7 @@ The browser never decides any rule. It asks, the C++ answers, and the browser ju
 
 ---
 
-## 🙏 Credits and how I built this
+## 🙏 Credits and how I built this 🙏
 
 - **cpp-httplib** by Yuji Hirose (`third_party/httplib.h`, MIT licence, see `third_party/LICENSE-httplib.txt`) handles the network part of the **GUI bonus only**.
   The required console app uses nothing but the C++ standard library.
