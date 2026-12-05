@@ -1,0 +1,13 @@
+# Built programs (anyone can rebuild them with the commands in the README)
+LibraryManagement
+LibraryManagement.exe
+LibraryGUI
+LibraryGUI.exe
+*.o
+.vscode/
+
+# Images I don't own (book covers, genre banners) stay on my computer only.
+# Without them, the GUI draws its own covers and gradients.
+covers/
+gui/assets/genres/
+gui/assets/genres.zip
