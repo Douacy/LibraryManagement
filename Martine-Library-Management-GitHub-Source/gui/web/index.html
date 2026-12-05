@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Golden Library</title>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="stylesheet" href="style.css?v=golden-10">
+</head>
+<body>
+  <canvas id="sparkles" aria-hidden="true"></canvas>
+
+  <div class="app">
+    <!-- ===== Sidebar ===== -->
+    <aside class="sidebar glass">
+      <div class="brand">
+        <span class="logo-wrap">
+          <span class="logo-particles" aria-hidden="true">
+            <span style="--drift-x:-68px;--drift-y:-8px;--delay:-1.6s">✦</span>
+            <span style="--drift-x:70px;--drift-y:-12px;--delay:-2.7s">✧</span>
+            <span style="--drift-x:-60px;--drift-y:21px;--delay:-3.2s">✦</span>
+            <span style="--drift-x:60px;--drift-y:24px;--delay:-2.3s">✦</span>
+            <span style="--drift-x:-53px;--drift-y:-30px;--delay:-2.1s">✧</span>
+            <span style="--drift-x:56px;--drift-y:-32px;--delay:-0.8s">✦</span>
+            <span style="--drift-x:-21px;--drift-y:-45px;--delay:-1.2s">✦</span>
+            <span style="--drift-x:21px;--drift-y:52px;--delay:-2.9s">✧</span>
+            <span style="--drift-x:-76px;--drift-y:-17px;--delay:-0.3s">✦</span>
+            <span style="--drift-x:76px;--drift-y:2px;--delay:-1.9s">✦</span>
+            <span style="--drift-x:-64px;--drift-y:32px;--delay:-2.6s">✧</span>
+            <span style="--drift-x:66px;--drift-y:19px;--delay:-1.0s">✧</span>
+          </span>
+          <img src="/assets/logo.png" alt="" class="brand-logo">
+        </span>
+        <h1>The Golden Library</h1>
+        <blockquote class="quote">
+          <p>“A reader lives a thousand lives before he dies. The man who never reads lives only one.”</p>
+          <cite>George R. R. Martin</cite>
+        </blockquote>
+      </div>
+
+      <dl class="stats" id="stats"></dl>
+
+      <nav aria-label="Library sections">
+        <button class="nav-item" data-view="all"><span class="nav-emoji">📚</span>All books</button>
+        <button class="nav-item" data-view="wishlist"><span class="nav-emoji" aria-hidden="true"><span class="wishlist-heart">♡</span></span>Wishlist</button>
+        <button class="nav-item" data-view="finished"><svg class="nav-emoji nav-ribbon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10v18l-5-3.5L7 21z"/></svg>Finished</button>
+        <h2 class="nav-heading">Genres</h2>
+        <div class="genre-list" id="genre-list"></div>
+      </nav>
+
+      <div class="sidebar-actions">
+        <button class="btn btn-gold" id="open-add">Add a book</button>
+        <div class="row">
+          <button class="btn" id="save">Save</button>
+          <button class="btn" id="quit">Save &amp; close</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ===== Main area ===== -->
+    <main class="main">
+      <form class="search glass" id="search-form" role="search">
+        <label for="search-input" class="visually-hidden">Search by author</label>
+        <input id="search-input" name="query" autocomplete="off" placeholder="Search by author, e.g. “Jane Austen”">
+        <label class="exact"><input type="checkbox" id="exact-search"> Exact match</label>
+        <button class="btn btn-gold" type="submit">Search</button>
+        <button class="btn" type="button" id="search-clear" hidden>Clear</button>
+      </form>
+      <p class="search-result" id="search-result" aria-live="polite"></p>
+
+      <!-- Genre page header (hidden on the main view) -->
+      <section class="genre-page genre-exhibit glass" id="genre-page" hidden>
+        <div class="genre-hero" id="genre-hero"></div>
+        <div class="genre-intro">
+          <h2 id="genre-title"></h2>
+          <p id="genre-description"></p>
+        </div>
+        <div class="genre-stills" id="genre-stills"></div>
+      </section>
+
+      <h2 class="view-title" id="view-title" hidden></h2>
+
+      <section class="borrowed glass" id="borrowed-section" aria-labelledby="borrowed-title">
+        <h2 id="borrowed-title">Currently borrowed</h2>
+        <ol class="borrowed-strip" id="borrowed-strip"></ol>
+      </section>
+
+      <section class="shelf" aria-labelledby="paper-title">
+        <h2 id="paper-title">Paper books <span class="count" id="paper-count"></span></h2>
+        <ol class="books" id="paper-list" aria-labelledby="paper-title"></ol>
+      </section>
+
+      <section class="shelf" aria-labelledby="ebook-title">
+        <h2 id="ebook-title">E-books <span class="count" id="ebook-count"></span></h2>
+        <ol class="books" id="ebook-list" aria-labelledby="ebook-title"></ol>
+      </section>
+    </main>
+  </div>
+
+  <!-- ===== Book detail panel ===== -->
+  <aside class="detail glass" id="detail" aria-labelledby="detail-title" hidden>
+    <div class="detail-backdrop" aria-hidden="true"><img id="detail-backdrop-image" alt="" hidden></div>
+    <div class="detail-content">
+    <button class="close" id="close-detail" aria-label="Close">×</button>
+    <div class="detail-head">
+      <div class="detail-cover" id="detail-cover"></div>
+      <div>
+        <p class="detail-kind" id="detail-kind"></p>
+        <h2 id="detail-title"></h2>
+        <p class="detail-author" id="detail-author"></p>
+        <p class="detail-status" id="detail-status"></p>
+      </div>
+    </div>
+    <div class="detail-actions" id="detail-actions"></div>
+    <div class="detail-toggles">
+      <button class="chip" id="toggle-wishlist" aria-pressed="false"><span class="wishlist-heart" aria-hidden="true">♡</span> Wishlist</button>
+      <button class="chip" id="toggle-finished" aria-pressed="false">Finished</button>
+      <button type="button" class="chip" id="share-book">Share</button>
+    </div>
+
+    <form class="journal" id="journal-form">
+      <label>Genre <select name="genre" class="genre-select" id="journal-genre"></select></label>
+
+      <div class="rating-block">
+        <h3>My rating</h3>
+        <div id="rating-area"></div>
+      </div>
+
+      <label>My review
+        <textarea name="review" id="journal-review" rows="4" maxlength="2000"
+                  placeholder="What stayed with you? (no semicolons)"></textarea>
+      </label>
+      <p class="form-error" id="journal-error" role="alert"></p>
+      <button class="btn btn-gold" type="submit">Save journal</button>
+    </form>
+    </div>
+  </aside>
+
+  <!-- Share is a local preview: the logos never open or post to social platforms. -->
+  <dialog id="share-dialog" class="glass" aria-labelledby="share-title" aria-describedby="share-note">
+    <button class="close" type="button" id="close-share" aria-label="Close share preview">×</button>
+    <p class="share-eyebrow">Pass a little wonder along</p>
+    <h2 id="share-title">Share this book</h2>
+    <p class="share-note" id="share-note">A playful preview only. Nothing is posted or sent.</p>
+    <div class="share-preview">
+      <div id="share-preview-cover"></div>
+      <div><h3 id="share-book-title"></h3><p id="share-book-author"></p></div>
+    </div>
+    <div class="share-message">
+      <p class="share-caption" id="share-caption"></p>
+      <div class="share-copy-row">
+        <p id="share-copy-status" role="status"></p>
+        <button class="btn" type="button" id="share-copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a4 4 0 0 0 6 .5l3-3a4 4 0 0 0-5.7-5.7l-1.7 1.7m2.4 4.5a4 4 0 0 0-6-.5l-3 3a4 4 0 0 0 5.7 5.7l1.7-1.7"/>
+          </svg>
+          Copy share text
+        </button>
+      </div>
+    </div>
+    <div class="share-platforms" id="share-platforms" role="group" aria-label="Preview a social platform"></div>
+    <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
+    <div class="dialog-actions"><button class="btn btn-gold" id="share-done">Done</button></div>
+  </dialog>
+
+  <!-- ===== Evaluation questionnaire ===== -->
+  <dialog id="eval-dialog" class="glass">
+    <button class="close" type="button" id="eval-cancel-top" aria-label="Exit evaluation without saving">×</button>
+    <div id="eval-body"></div>
+  </dialog>
+
+  <!-- ===== Remove confirmation ===== -->
+  <dialog id="confirm-dialog" class="glass">
+    <h2>Remove this book?</h2>
+    <p id="confirm-text"></p>
+    <div class="dialog-actions">
+      <button class="btn" id="confirm-no">No, keep it</button>
+      <button class="btn btn-danger" id="confirm-yes">Yes, remove</button>
+    </div>
+  </dialog>
+
+  <!-- ===== Add-a-book window ===== -->
+  <dialog id="add-dialog" class="glass">
+    <form id="add-form" method="dialog">
+      <h2>Add a book</h2>
+      <fieldset class="toggle">
+        <legend>Type</legend>
+        <label><input type="radio" name="type" value="paper" checked> Paper book</label>
+        <label><input type="radio" name="type" value="ebook"> E-book</label>
+      </fieldset>
+      <label>Title <input name="title" required maxlength="200"></label>
+      <label>Author <input name="author" required maxlength="200"></label>
+      <div class="field-pair">
+        <label>Year <input name="year" inputmode="numeric" required></label>
+        <label id="size-field" hidden>Size (MB) <input name="size" inputmode="decimal"></label>
+      </div>
+      <label>Genre <select name="genre" class="genre-select" id="add-genre"></select></label>
+      <p class="form-error" id="add-error" role="alert"></p>
+      <div class="dialog-actions">
+        <button class="btn" type="button" id="cancel-add">Cancel</button>
+        <button class="btn btn-gold" type="submit">Add to the shelf</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ===== Download log ===== -->
+  <dialog id="download-dialog" class="glass">
+    <h2>Download</h2>
+    <pre id="download-log"></pre>
+    <div class="dialog-actions"><button class="btn btn-gold" id="close-download">Close</button></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="genres.js?v=golden-10"></script>
+  <script src="effects.js?v=golden-8"></script>
+  <script src="app.js?v=golden-10"></script>
+  <script src="vendor/liquid-glass/container.js"></script>
+  <script src="library-glass.js?v=golden-6"></script>
+</body>
+</html>
