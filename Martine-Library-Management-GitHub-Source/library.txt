@@ -1,4 +1,0 @@
-BOOK;Voyage au phare;Camille Laurent;2020;0
-BOOK;Les chemins du matin;Alex Martin;2022;0
-EBOOK;Carnets du large;Camille Laurent;2021;0;3.2
-EBOOK;Les jardins de demain;Alex Martin;2023;1;4.8
