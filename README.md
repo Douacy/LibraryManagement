@@ -1,4 +1,4 @@
-# 📚 The Golden Library: Library Management in C++
+# 📚 The Golden Library: Library Management in C++ 📚
 
 Hello, hello. This is my C++ capstone project for DSTI.
 
