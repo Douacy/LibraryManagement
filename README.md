@@ -336,7 +336,7 @@ The browser never decides any rule. It asks, the C++ answers, and the browser ju
 - The book covers and genre artwork in `covers/` and `gui/assets/genres/` are
   optional and excluded from the public repository by `.gitignore`. The GUI
   draws its own book covers and uses the genre theme color when the artwork is absent.
-- I used AI assistants (Claude & ChatGPT) as tutors and coding partners while building this project:
+- I used AI assistants (ChatGPT & GitHub Copilot) as tutors and coding partners while building this project:
   to explain & understand concepts, review my code, suggest fixes and help with the GUI design.
 
 *Martine Ly : DSTI, C++ Enterprise Development Ecosystems, 2026*
